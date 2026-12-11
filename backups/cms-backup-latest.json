@@ -1,0 +1,1258 @@
+﻿{
+  "format": "OLStudyX.CmsBackup.v1",
+  "backupCreatedAt": "2026-12-11T14:36:20.2164292+05:30",
+  "backupKind": "manual",
+  "cmsVersion": 34,
+  "cmsUpdatedAt": "2026-12-11T08:34:10.636Z",
+  "workerBaseUrl": "https://ol-studyx-push-worker.study-x-institute.workers.dev",
+  "summary": {
+    "gradeSubjects": 5,
+    "shortNotes": 51,
+    "books": 16,
+    "pastPaperSubjects": 1,
+    "pastPaperYears": 6,
+    "teachers": 2,
+    "liveClasses": 1,
+    "voiceNotes": 0,
+    "mcqQuizzes": 0
+  },
+  "bundle": {
+    "version": 34,
+    "updatedAt": "2026-12-11T08:34:10.636Z",
+    "liveClasses": [
+      {
+        "id": "live-pathum-today",
+        "teacherName": "පැතුම් අබේවික්‍රම",
+        "teacherPhotoUrl": "/assets/teachers/pathum-avatar.webp?v=2",
+        "subject": "O/L විද්‍යාව",
+        "gradeLabel": "Grade 10 & 11",
+        "topic": "2023 Past Paper MCQ & Structured සාකච්ඡාව",
+        "dayLabel": "අද (Today)",
+        "timeLabel": "රාත්‍රී 10.00",
+        "status": "upcoming",
+        "isFree": true,
+        "zoomUrl": "https://zoom.us/j/0000000000",
+        "youtubeUrl": "https://www.youtube.com/live/Vdr52_F-gMA",
+        "startHour24": 22,
+        "startMinute": 0
+      }
+    ],
+    "grades": {
+      "g9": {
+        "science": {
+          "term1": {
+            "title": "1 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term2": {
+            "title": "2 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term3": {
+            "title": "3 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "shortNotes": [
+            {
+              "id": "sn1",
+              "title": "01. New Lesson Title",
+              "sub": "Short description",
+              "badge": "Unit 01",
+              "size": "3.05 MB",
+              "pages": "6 Pages",
+              "image": "",
+              "driveLink": "https://drive.google.com/file/d/1xjCUwCyerwFIuE4cHFMISsqgj-7j0_8H/view?usp=sharing"
+            }
+          ],
+          "textbookPart1": {
+            "title": "පෙළපොත - I කොටස",
+            "badge": "Part 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "textbookPart2": {
+            "title": "පෙළපොත - II කොටස",
+            "badge": "Part 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart1": {
+            "title": "ගුරු මාර්ගෝපදේශය - I කොටස",
+            "badge": "Guide 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart2": {
+            "title": "ගුරු මාර්ගෝපදේශය - II කොටස",
+            "badge": "Guide 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          }
+        }
+      },
+      "g10": {
+        "science": {
+          "term1": {
+            "title": "1 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term2": {
+            "title": "2 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term3": {
+            "title": "3 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "shortNotes": [],
+          "textbookPart1": {
+            "title": "පෙළපොත - I කොටස",
+            "badge": "Part 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "textbookPart2": {
+            "title": "පෙළපොත - II කොටස",
+            "badge": "Part 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart1": {
+            "title": "ගුරු මාර්ගෝපදේශය - I කොටස",
+            "badge": "Guide 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart2": {
+            "title": "ගුරු මාර්ගෝපදේශය - II කොටස",
+            "badge": "Guide 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          }
+        },
+        "sinhala": {
+          "term1": {
+            "title": "1 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term2": {
+            "title": "2 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term3": {
+            "title": "3 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "shortNotes": [
+            {
+              "id": "sn1",
+              "title": "01. අතීතයෙන් කතාවක්",
+              "sub": "මිහින්තලේ පුරාවෘත්තය සහ ඓතිහාසික පසුබිම",
+              "badge": "Unit 01",
+              "size": "1.55 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-01.webp",
+              "driveLink": "https://drive.google.com/file/d/1xFJ9Oc4qCWpYU_5uIxv_gtZSDhRPC5hB/view?usp=sharing"
+            },
+            {
+              "id": "sn2",
+              "title": "02. සිංහල අක්ෂර මාලාව",
+              "sub": "ස්වර, ව්‍යඤ්ජන සහ අක්ෂර වර්ගීකරණය",
+              "badge": "Unit 02",
+              "size": "1.54 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-02.webp",
+              "driveLink": "https://drive.google.com/file/d/1-oOIOoA6WEX6OEn-y0nPQRTjFFzvrD0B/view?usp=sharing"
+            },
+            {
+              "id": "sn3",
+              "title": "03. ප්‍රාදේශීය ව්‍යවහාර",
+              "sub": "ප්‍රාදේශීය වදන්, නාම හා ක්‍රියා ප්‍රකෘති",
+              "badge": "Unit 03",
+              "size": "2.09 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-03.webp",
+              "driveLink": "https://drive.google.com/file/d/1jJXIM-tHfYwSWFgU0eQ4QsZEMNdAceEA/view?usp=sharing"
+            },
+            {
+              "id": "sn4",
+              "title": "04. ආරාමයේ නිර්මාණය",
+              "sub": "රූඪි, ප්‍රස්තාව පිරුළු සහ යුගල පද",
+              "badge": "Unit 04",
+              "size": "4.14 MB",
+              "pages": "9 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-04.webp",
+              "driveLink": "https://drive.google.com/file/d/1WwFhL_OmYfb1i3kNoKpMeT7n29Qoe_lr/view?usp=sharing"
+            },
+            {
+              "id": "sn5",
+              "title": "05. ආචාර්ය සී. ඩබ්ලිව්. ඩබ්ලිව්. කන්නන්ගර",
+              "sub": "නිදහස් අධ්‍යාපනයේ පියාගේ චරිතාපදානය",
+              "badge": "Unit 05",
+              "size": "2.00 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-05.webp",
+              "driveLink": "https://drive.google.com/file/d/1LZPLGsovuDB_nIaUXHsrNUwDgscK_jSA/view?usp=sharing"
+            },
+            {
+              "id": "sn6",
+              "title": "06. මං තනන්නෝ",
+              "sub": "සමාජ මෙහෙවර සහ කැපවීම පිළිබඳ විමසුම",
+              "badge": "Unit 06",
+              "size": "2.52 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-06.webp",
+              "driveLink": "https://drive.google.com/file/d/186WirCUqJiACplpjPJ79IhsXx6V7By6I/view?usp=sharing"
+            },
+            {
+              "id": "sn7",
+              "title": "07. බසින් රස මවන සාහිත්‍යය",
+              "sub": "සාහිත්‍ය රසාස්වාදය සහ භාෂා සෞන්දර්යය",
+              "badge": "Unit 07",
+              "size": "1.43 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-07.webp",
+              "driveLink": "https://drive.google.com/file/d/1WB3n0WGwVvHKXD9AhSTNoBoGOlG02usi/view?usp=sharing"
+            },
+            {
+              "id": "sn8",
+              "title": "08. මේ අපේ උදාර වූ මාතෘ භූමියයි",
+              "sub": "දේශාභිමානය සහ ජාතික සමඟිය",
+              "badge": "Unit 08",
+              "size": "1.54 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-08.webp",
+              "driveLink": "https://drive.google.com/file/d/1XbiYZlQuIblflnwC4_gX-ScX7RxGtX1d/view?usp=sharing"
+            },
+            {
+              "id": "sn9",
+              "title": "09. කර්තෘ කාරක වාක්‍ය සහ කර්ම කාරක වාක්‍ය",
+              "sub": "වාක්‍ය රටා සහ විශේෂ වාක්‍ය රීති",
+              "badge": "Unit 09",
+              "size": "2.69 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-09.webp",
+              "driveLink": "https://drive.google.com/file/d/15MR66xSIrH_xUizWsso8edphriGhmUC5/view?usp=sharing"
+            },
+            {
+              "id": "sn10",
+              "title": "10. පුවත්පත් විශේෂාංග ලිපි",
+              "sub": "විශේෂාංග ලිපි රචනය සහ ආකෘතිය",
+              "badge": "Unit 10",
+              "size": "2.99 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-10.webp",
+              "driveLink": "https://drive.google.com/file/d/1Zrl8wUx5S8ohyKc3bgqS-b8C7yS3UweE/view?usp=sharing"
+            },
+            {
+              "id": "sn11",
+              "title": "11. පැරණි ජීවනෝපාය ක්‍රම හා බැඳුණු සිරිත් විරිත්",
+              "sub": "සාම්ප්‍රදායික කර්මාන්ත සහ සංස්කෘතික චාරිත්‍ර",
+              "badge": "Unit 11",
+              "size": "1.62 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-11.webp",
+              "driveLink": "https://drive.google.com/file/d/1rp-tudQydBEyIJhqGcLdLqNXWiWFpy5Y/view?usp=sharing"
+            },
+            {
+              "id": "sn12",
+              "title": "12. කාව්‍ය නිර්මාණකරණය",
+              "sub": "නූතන කවියේ ලක්ෂණ සහ කවි රසවින්දනය",
+              "badge": "Unit 12",
+              "size": "1.52 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-12.webp",
+              "driveLink": "https://drive.google.com/file/d/1ozpaH77m3bIN7Qbpx2gQ8P2RGHvb7Eqe/view?usp=sharing"
+            },
+            {
+              "id": "sn13",
+              "title": "13. ආචාර්ය ටී. බී. ජයා",
+              "sub": "ජාතික මෙහෙවර, රාජකාරි හා ව්‍යාපාරික ලිපි",
+              "badge": "Unit 13",
+              "size": "2.41 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-13.webp",
+              "driveLink": "https://drive.google.com/file/d/1KuCN_N-9XW_Ezmj1iaqjPPQN9JFzz6bL/view?usp=sharing"
+            },
+            {
+              "id": "sn14",
+              "title": "14. හොරොක්කෝව",
+              "sub": "නාට්‍ය පිටපත් රචනය සහ සංවාද ශිල්පය",
+              "badge": "Unit 14",
+              "size": "3.75 MB",
+              "pages": "7 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-14.webp",
+              "driveLink": "https://drive.google.com/file/d/1LF_P678o4L1bqNkoZXfq9OfaXNExY7z7/view?usp=sharing"
+            },
+            {
+              "id": "sn15",
+              "title": "15. ළඳේ මිසරද නො කරන් අප සියලු",
+              "sub": "පැරණි ගද්‍ය සාහිත්‍යය සහ සදාචාරාත්මක උපදේශ",
+              "badge": "Unit 15",
+              "size": "1.77 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-15.webp",
+              "driveLink": "https://drive.google.com/file/d/1oWIDLg5ogw1XRQpZd2Ev7QGFA2EZi2ID/view?usp=sharing"
+            },
+            {
+              "id": "sn16",
+              "title": "16. එතෙපුල් අමා වැස්සෙන්",
+              "sub": "උපමා, රූපක, අක්ෂර වින්‍යාසය හා විරාම ලකුණු",
+              "badge": "Unit 16",
+              "size": "4.84 MB",
+              "pages": "9 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-16.webp",
+              "driveLink": "https://drive.google.com/file/d/1dkrV0ELuaF7wJ_xMuFdP4fa_zRF0PWUt/view?usp=sharing"
+            },
+            {
+              "id": "sn17",
+              "title": "17. මහාචාර්ය සේනක බිබිලේ",
+              "sub": "ඖෂධ ප්‍රතිපත්තිය, වාර්තාකරණය හා න්‍යාය පත්‍ර",
+              "badge": "Unit 17",
+              "size": "3.39 MB",
+              "pages": "7 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-17.webp",
+              "driveLink": "https://drive.google.com/file/d/1jKUyT6xkkFM7fmZkd54w6qzbsqXQhwFo/view?usp=sharing"
+            },
+            {
+              "id": "sn18",
+              "title": "18. ආපදා කළමනාකරණය",
+              "sub": "ස්වාභාවික ආපදා සහ ශබ්දකෝෂ පරිහරණය",
+              "badge": "Unit 18",
+              "size": "3.14 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-18.webp",
+              "driveLink": "https://drive.google.com/file/d/1ffAoJPd5mvhncBsMD82OrYNALtKpi8mw/view?usp=sharing"
+            },
+            {
+              "id": "sn19",
+              "title": "19. සන්ධි",
+              "sub": "ස්වර හා ව්‍යඤ්ජන සන්ධි නීති",
+              "badge": "Unit 19",
+              "size": "1.42 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-19.webp",
+              "driveLink": "https://drive.google.com/file/d/1hsxVVr4D-gVhDZgK3mOWez8Su1xTiyKM/view?usp=sharing"
+            },
+            {
+              "id": "sn20",
+              "title": "20. ශ්‍රී ලංකාවේ පැරණි නිවාස",
+              "sub": "පැරණි ගෘහ නිර්මාණ ශිල්පය සහ අව්‍යය පද",
+              "badge": "Unit 20",
+              "size": "1.44 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-20.webp",
+              "driveLink": "https://drive.google.com/file/d/1Odw42wh2H3w-dxg37H_MMHtjauQK7e_b/view?usp=sharing"
+            },
+            {
+              "id": "sn21",
+              "title": "21. මිනි ගණ සඳෙස් වැනුමින්",
+              "sub": "සන්දේශ කාව්‍ය පසුබිම සහ ක්‍රම විකාශය",
+              "badge": "Unit 21",
+              "size": "1.59 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-21.webp",
+              "driveLink": "https://drive.google.com/file/d/1lb5so4XO_5smRm4-NigE5S6rSHL03qRW/view?usp=sharing"
+            },
+            {
+              "id": "sn22",
+              "title": "22. දීපාවලි උත්සවය",
+              "sub": "සංස්කෘතික අගය, අත්පත්‍රිකා, දැන්වීම් හා සටහන්",
+              "badge": "Unit 22",
+              "size": "3.65 MB",
+              "pages": "8 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-22.webp",
+              "driveLink": "https://drive.google.com/file/d/1-Wx_iwd__2wot6y9uCIChZmO3aLgq1ZQ/view?usp=sharing"
+            },
+            {
+              "id": "sn23",
+              "title": "23. සාහිත්‍ය නිර්මාණ විචාරය",
+              "sub": "ගද්‍ය හා පද්‍ය විචාර රචනා ක්‍රමවේදය",
+              "badge": "Unit 23",
+              "size": "1.36 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/short-notes/grade-10-sin-lesson-23.webp",
+              "driveLink": "https://drive.google.com/file/d/1tvOst9oZYBl1rjHBXwx1xsKK24Jcnu0W/view?usp=sharing"
+            }
+          ],
+          "textbooks": [
+            {
+              "id": "tb-1",
+              "title": "පෙළපොත ",
+              "badge": "Part 01",
+              "desc": "",
+              "size": "2.36 MB",
+              "pages": "224 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/books/grade-10-sinhala-text-book-cover-img.webp",
+              "driveLink": "https://drive.google.com/file/d/1hclpIra6gthPOU10aNLZ5a4Zr_imiLA6/view?usp=sharing"
+            }
+          ],
+          "teachersGuides": [
+            {
+              "id": "tg-1",
+              "title": "ගුරු මාර්ගෝපදේශය ",
+              "badge": "Guide 01",
+              "desc": "ගුරුවරුන් සඳහා වන නිල මාර්ගෝපදේශ සංග්‍රහය",
+              "size": "571.2 KB",
+              "pages": "73 Pages",
+              "image": "",
+              "driveLink": "https://drive.google.com/file/d/1FbGo_NxNAJRccrBK0i3rmaXnSJThMVSx/view?usp=sharing"
+            }
+          ],
+          "textbookPart1": {
+            "id": "tb-1",
+            "title": "පෙළපොත ",
+            "badge": "Part 01",
+            "desc": "",
+            "size": "2.36 MB",
+            "pages": "224 Pages",
+            "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g10/sinhala/books/grade-10-sinhala-text-book-cover-img.webp",
+            "driveLink": "https://drive.google.com/file/d/1hclpIra6gthPOU10aNLZ5a4Zr_imiLA6/view?usp=sharing"
+          },
+          "teachersGuidePart1": {
+            "id": "tg-1",
+            "title": "ගුරු මාර්ගෝපදේශය ",
+            "badge": "Guide 01",
+            "desc": "ගුරුවරුන් සඳහා වන නිල මාර්ගෝපදේශ සංග්‍රහය",
+            "size": "571.2 KB",
+            "pages": "73 Pages",
+            "image": "",
+            "driveLink": "https://drive.google.com/file/d/1FbGo_NxNAJRccrBK0i3rmaXnSJThMVSx/view?usp=sharing"
+          }
+        }
+      },
+      "g11": {
+        "science": {
+          "term1": {
+            "title": "1 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term2": {
+            "title": "2 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term3": {
+            "title": "3 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "shortNotes": [
+            {
+              "id": "sn1",
+              "title": "01. ජීවී පටක",
+              "sub": "ශාක හා සත්ත්ව පටක වර්ග සහ කෘත්‍ය",
+              "badge": "Unit 01",
+              "size": "3.97 MB",
+              "pages": "0 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/science/short-notes/sn1-20261206090632.webp",
+              "driveLink": "https://drive.google.com/file/d/1reh_e0xGV1xu0keT4nrPx0Lc_e4rbv8X/view?usp=sharing"
+            }
+          ],
+          "textbookPart1": {
+            "title": "පෙළපොත - I කොටස",
+            "badge": "Part 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "textbookPart2": {
+            "title": "පෙළපොත - II කොටස",
+            "badge": "Part 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart1": {
+            "title": "ගුරු මාර්ගෝපදේශය - I කොටස",
+            "badge": "Guide 01",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          },
+          "teachersGuidePart2": {
+            "title": "ගුරු මාර්ගෝපදේශය - II කොටස",
+            "badge": "Guide 02",
+            "desc": "",
+            "size": "Auto",
+            "pages": "Auto",
+            "driveLink": ""
+          }
+        },
+        "sinhala": {
+          "term1": {
+            "title": "1 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term2": {
+            "title": "2 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "term3": {
+            "title": "3 වන වාරය - පූර්ණ මොඩියුලය",
+            "desc": "",
+            "size": "0 MB",
+            "pages": "0 Pages",
+            "driveLink": "",
+            "termTests": []
+          },
+          "shortNotes": [
+            {
+              "id": "sn1",
+              "title": "01. දළදා පෙරහැර",
+              "sub": "පෙරහැර සංස්කෘතිය සහ වචන වෙන් කොට ලිවීම",
+              "badge": "Unit 01",
+              "size": "2.51 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-01.webp",
+              "driveLink": "https://drive.google.com/file/d/1ZlX9fpKKnMqr9PMouiQuF1IxaJNvTV3W/view?usp=sharing"
+            },
+            {
+              "id": "sn2",
+              "title": "02. දුකට කියන කවි සීපද",
+              "sub": "ජන කවි සම්ප්‍රදාය සහ සීපද රසවින්දනය",
+              "badge": "Unit 02",
+              "size": "1.57 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-02.webp",
+              "driveLink": "https://drive.google.com/file/d/1ufIo7u0m4N2dAX88n5PJKv3DklZ4Z1sD/view?usp=sharing"
+            },
+            {
+              "id": "sn3",
+              "title": "03. අක්ෂර මාලාව හා අක්ෂර වින්‍යාසය",
+              "sub": "සිංහල අක්ෂර මාලාව සහ නිවැරදි අක්ෂර වින්‍යාසය",
+              "badge": "Unit 03",
+              "size": "2.90 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-03.webp",
+              "driveLink": "https://drive.google.com/file/d/1dzBmKfjroK3icDeH7M4Phvhd4vTDEE1J/view?usp=sharing"
+            },
+            {
+              "id": "sn4",
+              "title": "04. විශ්වකෝෂය",
+              "sub": "විශ්වකෝෂ භාවිතය සහ සිංහල අකාරාදී පිළිවෙළ",
+              "badge": "Unit 04",
+              "size": "2.47 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-04.webp",
+              "driveLink": "https://drive.google.com/file/d/1izB-Oak_2yLNGIEvUiD_-kOK8lIXeTsY/view?usp=sharing"
+            },
+            {
+              "id": "sn5",
+              "title": "05. රසින් රස මවන බස් මහිමය",
+              "sub": "භාෂාවේ සෞන්දර්යය සහ ශෛලීන්",
+              "badge": "Unit 05",
+              "size": "2.45 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-05.webp",
+              "driveLink": "https://drive.google.com/file/d/12rmgKLXKZPa8GaKOtxtW8L57HylXRIQM/view?usp=sharing"
+            },
+            {
+              "id": "sn6",
+              "title": "06. වාක්‍ය රීති",
+              "sub": "කර්තෘ, කර්ම කාරක භේදය සහ විශේෂ වාක්‍ය රීති",
+              "badge": "Unit 06",
+              "size": "2.88 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-06.webp",
+              "driveLink": "https://drive.google.com/file/d/1KaKcyPeaf70jsr-ODGl2H3IyyRu-Dr8D/view?usp=sharing"
+            },
+            {
+              "id": "sn7",
+              "title": "07. වාක්‍ය රචනය",
+              "sub": "සාර්ථක වාක්‍ය රචනා ක්‍රමවේදය",
+              "badge": "Unit 07",
+              "size": "2.16 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-07.webp",
+              "driveLink": "https://drive.google.com/file/d/1XjxCeZcHfcR_4p75LXFBcPXoynbNqUAm/view?usp=sharing"
+            },
+            {
+              "id": "sn8",
+              "title": "08. සාහිත්‍ය රස වින්දනය හා විචාරය",
+              "sub": "සාහිත්‍ය රසාස්වාදය සහ සාරාංශකරණය",
+              "badge": "Unit 08",
+              "size": "1.94 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-08.webp",
+              "driveLink": "https://drive.google.com/file/d/1Wq3mZBJi_fguA34-LRtuuPgy2bhq4Sf9/view?usp=sharing"
+            },
+            {
+              "id": "sn9",
+              "title": "09. දියවර සිරිසර",
+              "sub": "ජල සම්පතෙහි අගය සහ පරිසර සංරක්ෂණය",
+              "badge": "Unit 09",
+              "size": "2.06 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-09.webp",
+              "driveLink": "https://drive.google.com/file/d/1bxH17XQjIVqVJ2X7FAJZfLi2EsNOz0IR/view?usp=sharing"
+            },
+            {
+              "id": "sn10",
+              "title": "10. ශ්‍රීමත් ඇල්බට් පීරිස්",
+              "sub": "ශ්‍රීමත් ඇල්බට් පීරිස් චරිතාපදානය සහ සේවය",
+              "badge": "Unit 10",
+              "size": "2.65 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-10.webp",
+              "driveLink": "https://drive.google.com/file/d/16FNG9X3cza2hjaI8dwwPpq_3tLjhgK46/view?usp=sharing"
+            },
+            {
+              "id": "sn11",
+              "title": "11. විභක්ති",
+              "sub": "නාම පද වරනැගීම සහ විභක්ති භාවිතය",
+              "badge": "Unit 11",
+              "size": "2.02 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-11.webp",
+              "driveLink": "https://drive.google.com/file/d/10QvahP9mctT5I3Ea1JfredgNS02lJlmP/view?usp=sharing"
+            },
+            {
+              "id": "sn12",
+              "title": "12. සිත ඉසුලූ හැටි අසනු ය විස්තර",
+              "sub": "පැරණි පද්‍ය සාහිත්‍යය සහ ව්‍යාපාරික ලිපි",
+              "badge": "Unit 12",
+              "size": "3.19 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-12.webp",
+              "driveLink": "https://drive.google.com/file/d/13Ppb__7IaRwUvaMRqTx6Y5nnakNQWCWL/view?usp=sharing"
+            },
+            {
+              "id": "sn13",
+              "title": "13. බහු විධ මාධ්‍ය භාවිතය",
+              "sub": "නූතන සන්නිවේදන මාධ්‍ය සහ භාවිතය",
+              "badge": "Unit 13",
+              "size": "2.16 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-13.webp",
+              "driveLink": "https://drive.google.com/file/d/12l08YHPnMwLL7cpZAPZTTW08CTKBe6xu/view?usp=sharing"
+            },
+            {
+              "id": "sn14",
+              "title": "14. රට වටා පද රටා",
+              "sub": "කාව්‍ය ආකෘතිය සහ සන්ධි නීති",
+              "badge": "Unit 14",
+              "size": "2.62 MB",
+              "pages": "6 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-14.webp",
+              "driveLink": "https://drive.google.com/file/d/11shxjkr16G6mTl0cckrJ3e3NBAtOWM1e/view?usp=sharing"
+            },
+            {
+              "id": "sn15",
+              "title": "15. සමාස",
+              "sub": "සමාස පද වර්ගීකරණය සහ භාවිතය",
+              "badge": "Unit 15",
+              "size": "1.89 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-15.webp",
+              "driveLink": "https://drive.google.com/file/d/1WJiJkjXeF4vxcUsEUlI5Qyi7khQYquHa/view?usp=sharing"
+            },
+            {
+              "id": "sn16",
+              "title": "16. ශෝකයත් රසයක් කළ මිනිසෙක්",
+              "sub": "ශෝකය රසයක් බවට පත් කළ නිර්මාණකරණය",
+              "badge": "Unit 16",
+              "size": "2.29 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-16.webp",
+              "driveLink": "https://drive.google.com/file/d/1Bfz3JaKwZouf1rot98ZHQyGF0cik8oJo/view?usp=sharing"
+            },
+            {
+              "id": "sn17",
+              "title": "17. ප්‍රත්‍යාර්ථ නාම",
+              "sub": "තද්ධිත සහ කෘදන්ත පද සෑදීම",
+              "badge": "Unit 17",
+              "size": "2.24 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-17.webp",
+              "driveLink": "https://drive.google.com/file/d/1Y1_UnjEZW5222xvsg3CfZetDF7aMIWvc/view?usp=sharing"
+            },
+            {
+              "id": "sn18",
+              "title": "18. මිහි ලිය නළලේ අංජන තිලකේ...",
+              "sub": "ස්වාභාවික සෞන්දර්යය වර්ණනා කිරීම",
+              "badge": "Unit 18",
+              "size": "2.10 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-18.webp",
+              "driveLink": "https://drive.google.com/file/d/1fJZ529XjYQjXw7rrTmcUzzShoJKJ6Tg4/view?usp=sharing"
+            },
+            {
+              "id": "sn19",
+              "title": "19. බළන්ගොඩින් ගැලූ පැණසර මෙත් ගඟුල",
+              "sub": "බළන්ගොඩ ආනන්ද මෛත්‍රෙය මහ නාහිමි චරිතාපදානය",
+              "badge": "Unit 19",
+              "size": "2.03 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-19.webp",
+              "driveLink": "https://drive.google.com/file/d/1e-II8CUkurbLa7FQHcgNRUnEIPvTuFOp/view?usp=sharing"
+            },
+            {
+              "id": "sn20",
+              "title": "20. අද්‍යතන සාහිත්‍ය නිර්මාණයන්හි භාෂාව",
+              "sub": "නූතන සාහිත්‍ය භාෂාව සහ අව්‍යය පද",
+              "badge": "Unit 20",
+              "size": "2.57 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-20.webp",
+              "driveLink": "https://drive.google.com/file/d/1in0GrpEr55iSZAx7l-dXpdm0v3mjs4ge/view?usp=sharing"
+            },
+            {
+              "id": "sn21",
+              "title": "21. වතුර මල",
+              "sub": "සොබාදහමේ සුන්දරත්වය සහ කාව්‍යමය ප්‍රකාශනය",
+              "badge": "Unit 21",
+              "size": "2.78 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-21.webp",
+              "driveLink": "https://drive.google.com/file/d/1mrUxAfbBjizyh1FxdzFvDYZRzNXfqIyL/view?usp=sharing"
+            },
+            {
+              "id": "sn22",
+              "title": "22. පුවත්පත් වාර්තා, දැන්වීම් සහ ප්‍රායෝගික ලේඛන",
+              "sub": "ප්‍රායෝගික ලේඛන, දැන්වීම් සහ ආකෘති පත්‍ර",
+              "badge": "Unit 22",
+              "size": "2.59 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-22.webp",
+              "driveLink": "https://drive.google.com/file/d/1915Eaz4RmYYkTm8G7cDv4e8patBSL-SS/view?usp=sharing"
+            },
+            {
+              "id": "sn23",
+              "title": "23. සුභාෂිතය",
+              "sub": "සුභාෂිතය කාව්‍යය සහ උපදේශාත්මක කවි",
+              "badge": "Unit 23",
+              "size": "1.55 MB",
+              "pages": "3 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-23.webp",
+              "driveLink": "https://drive.google.com/file/d/1_6qbnerKg7HgNGzoAkIASDNbtBo0Mry8/view?usp=sharing"
+            },
+            {
+              "id": "sn24",
+              "title": "24. අත්දැකීම් ප්‍රතිනිර්මාණය",
+              "sub": "ජීවන අත්දැකීම් සාහිත්‍යයට නැගීම",
+              "badge": "Unit 24",
+              "size": "2.18 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-24.webp",
+              "driveLink": "https://drive.google.com/file/d/152nnDb702YaR4R7O1l49-ACfyA7Kitzu/view?usp=sharing"
+            },
+            {
+              "id": "sn25",
+              "title": "25. ශ්‍රී ලංකාවේ ජුරාසික යුගය",
+              "sub": "ශ්‍රී ලංකාවේ පුරාවිද්‍යාත්මක උරුමය සහ විරාම ලකුණු",
+              "badge": "Unit 25",
+              "size": "2.08 MB",
+              "pages": "4 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-25.webp",
+              "driveLink": "https://drive.google.com/file/d/1Xu6xszG-w_1pDkvRyUMBk3YXB2u7N0kO/view?usp=sharing"
+            },
+            {
+              "id": "sn26",
+              "title": "26. තල මල පිපිලා",
+              "sub": "ගැමි ජීවිතය, නාට්‍ය පිටපත් සහ සාම්ප්‍රදායික යෙදුම්",
+              "badge": "Unit 26",
+              "size": "2.66 MB",
+              "pages": "5 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/short-notes/grade-11-sin-lesson-26.webp",
+              "driveLink": "https://drive.google.com/file/d/1grjur3-OaMkvzZxM8n24IG0pDu2L0gpd/view?usp=sharing"
+            }
+          ],
+          "textbooks": [
+            {
+              "id": "tb-1",
+              "title": "පෙළපොත ",
+              "badge": "Part 01",
+              "desc": "සිංහල භාෂාව සහ සාහිත්‍යය රජයේ නිල සිංහල මාධ්‍ය පෙළපොත ",
+              "size": "6.96 MB",
+              "pages": "252 Pages",
+              "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/books/grade-11-textbook-cover-photo.webp",
+              "driveLink": "https://drive.google.com/file/d/1cCQjr1C-VwnQG83CTRILchrCRf40b1iQ/view?usp=sharing"
+            }
+          ],
+          "teachersGuides": [
+            {
+              "id": "tg-1",
+              "title": "ගුරු මාර්ගෝපදේශය ",
+              "badge": "Guide 01",
+              "desc": "ගුරුවරුන් සඳහා වන නිල මාර්ගෝපදේශ සංග්‍රහය",
+              "size": "597.5 KB",
+              "pages": "96 Pages",
+              "image": "",
+              "driveLink": "https://drive.google.com/file/d/1FZ5M5TgRmYY3Lg26lcUgCm09APRJyXyw/view?usp=sharing"
+            }
+          ],
+          "textbookPart1": {
+            "id": "tb-1",
+            "title": "පෙළපොත ",
+            "badge": "Part 01",
+            "desc": "සිංහල භාෂාව සහ සාහිත්‍යය රජයේ නිල සිංහල මාධ්‍ය පෙළපොත ",
+            "size": "6.96 MB",
+            "pages": "252 Pages",
+            "image": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/grades/g11/sinhala/books/grade-11-textbook-cover-photo.webp",
+            "driveLink": "https://drive.google.com/file/d/1cCQjr1C-VwnQG83CTRILchrCRf40b1iQ/view?usp=sharing"
+          },
+          "teachersGuidePart1": {
+            "id": "tg-1",
+            "title": "ගුරු මාර්ගෝපදේශය ",
+            "badge": "Guide 01",
+            "desc": "ගුරුවරුන් සඳහා වන නිල මාර්ගෝපදේශ සංග්‍රහය",
+            "size": "597.5 KB",
+            "pages": "96 Pages",
+            "image": "",
+            "driveLink": "https://drive.google.com/file/d/1FZ5M5TgRmYY3Lg26lcUgCm09APRJyXyw/view?usp=sharing"
+          }
+        }
+      }
+    },
+    "pastPapers": {
+      "sinhala": {
+        "2020": {
+          "paperPdf": "https://drive.google.com/file/d/1pwacTIcgKFdQuWw_vK8ihbDomXBgv83i/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1scezMZtqAUUwuGwuHp15htPISKpV3JoE/view?usp=sharing",
+          "size": "1.56 MB",
+          "pages": "11 Pgs",
+          "mcqSize": "2.20 MB",
+          "mcqPages": "37 Pgs"
+        },
+        "2021": {
+          "paperPdf": "https://drive.google.com/file/d/12jrEF1P_h-EXD3db0pUF5SiC3w9XWABH/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1_6BpBzkzLS6Tpu40pTcffbopQdlVpVEt/view?usp=sharing",
+          "size": "5.88 MB",
+          "pages": "11 Pgs",
+          "mcqSize": "3.74 MB",
+          "mcqPages": "37 Pgs"
+        },
+        "2022": {
+          "paperPdf": "https://drive.google.com/file/d/1Jj1P6zU3-KNejerW10juQuHGeBT1mtry/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1Fzkx1msjcjAxIcbv2NA80I22tsMjrsP4/view?usp=sharing",
+          "size": "6.07 MB",
+          "pages": "11 Pgs",
+          "mcqSize": "8.60 MB",
+          "mcqPages": "36 Pgs"
+        },
+        "2023": {
+          "paperPdf": "https://drive.google.com/file/d/1C1N5L-Dev99mdzYpKA9Ped4NysYo8djW/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1Gd71iHU5CFwP7G1r4skvxyI6avc_Mush/view?usp=sharing",
+          "size": "3.61 MB",
+          "pages": "11 Pgs",
+          "mcqSize": "4.19 MB",
+          "mcqPages": "34 Pgs"
+        },
+        "2024": {
+          "paperPdf": "https://drive.google.com/file/d/1sZ6Aq5P7xJGvwgs0aaGIc1bhq2axRaC2/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1NqHej0bU8LX3GYgxxCmn_EkyKzu0ealF/view?usp=sharing",
+          "size": "1.07 MB",
+          "pages": "11 Pgs",
+          "mcqSize": "4.97 MB",
+          "mcqPages": "35 Pgs"
+        },
+        "2025": {
+          "paperPdf": "https://drive.google.com/file/d/1q9xgl3gJOpLGFBk8t3ZwA9ztGtzlmfF7/view?usp=sharing",
+          "markingScheme": "https://drive.google.com/file/d/1FOgmAN0Yh16-8NxFQuaHr6Qf9bbhlY1_/view?usp=sharing",
+          "size": "2.50 MB",
+          "pages": "12 Pgs",
+          "mcqSize": "2.76 MB",
+          "mcqPages": "25 Pgs"
+        }
+      }
+    },
+    "teachers": [
+      {
+        "id": "pathum-abeysinghe",
+        "name": "පැතුම් අබේවික්‍රම",
+        "subjectShort": "Science · O/L",
+        "subjectSinhala": "O/L විද්‍යාව",
+        "tagline": "විද්‍යාව · Grade 10 & 11 Theory & Revision",
+        "bio": "10 සහ 11 ශ්‍රේණි සඳහා විද්‍යාව සරලව, ප්‍රායෝගිකව විභාගය ජයගන්න.",
+        "medium": "Sinhala Medium",
+        "deliveryMode": "Online Class",
+        "verified": false,
+        "media": {
+          "cardPhotoUrl": "/assets/teachers/pathum-card.webp?v=2",
+          "avatarPhotoUrl": "/assets/teachers/pathum-avatar.webp?v=2"
+        },
+        "contacts": {
+          "phoneDisplay": "077 123 4567",
+          "phoneHref": "tel:+94771234567",
+          "whatsappDirectUrl": "https://wa.me/94771234567",
+          "whatsappGroupUrl": "https://chat.whatsapp.com/example",
+          "whatsappChannelUrl": "",
+          "youtubeChannelUrl": "https://youtube.com/@example"
+        },
+        "youtubeVideos": [
+          {
+            "id": "yt-pathum-1",
+            "url": "https://www.youtube.com/live/Vdr52_F-gMA?si=HCEicl2b0ePZjHXg",
+            "title": "විද්‍යාව සජීවී පාඩම 01",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-pathum-2",
+            "url": "https://www.youtube.com/live/c4Rr2g_KkfQ?si=poO5Xvn3vrvhq4Mm",
+            "title": "විද්‍යාව සජීවී පාඩම 02",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-pathum-3",
+            "url": "https://www.youtube.com/live/RRKLOs1TAfg?si=FM4CGNr5Pguar92N",
+            "title": "විද්‍යාව සජීවී පාඩම 03",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-pathum-4",
+            "url": "https://www.youtube.com/live/4xawqBKnd1M?si=MSHCY8M3nRh8WggZ",
+            "title": "විද්‍යාව සජීවී පාඩම 04",
+            "subtitle": "YouTube Live · Free Lesson"
+          }
+        ],
+        "enrollmentSteps": [
+          "ඔබේ නම සහ ශ්‍රේණිය සමඟ WhatsApp පණිවිඩයක් එවන්න."
+        ],
+        "schedules": {
+          "10": [
+            {
+              "id": "g10-theory",
+              "type": "Theory",
+              "mode": "Online Zoom",
+              "gradeLabel": "10 ශ්‍රේණිය",
+              "dayLabel": "බ්‍රහස්පතින්දා (Thursday)",
+              "timeLabel": "රාත්‍රී 7.00",
+              "isFree": false,
+              "accessLabel": "Monthly Class"
+            },
+            {
+              "id": "g10-paper",
+              "type": "Paper Class",
+              "mode": "Online Zoom",
+              "gradeLabel": "10 & 11 ශ්‍රේණි",
+              "dayLabel": "බ්‍රහස්පතින්දා (Thursday)",
+              "timeLabel": "රාත්‍රී 9.30",
+              "isFree": true,
+              "accessLabel": "Total Free"
+            },
+            {
+              "id": "g10-revision",
+              "type": "Revision",
+              "mode": "Online Zoom",
+              "gradeLabel": "10 & 11 ශ්‍රේණි",
+              "dayLabel": "සඳුදා (Monday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false,
+              "accessLabel": "Monthly Class"
+            }
+          ],
+          "11": [
+            {
+              "id": "g11-paper",
+              "type": "Paper Class",
+              "mode": "Online Zoom",
+              "gradeLabel": "10 & 11 ශ්‍රේණි",
+              "dayLabel": "බ්‍රහස්පතින්දා (Thursday)",
+              "timeLabel": "රාත්‍රී 9.30",
+              "isFree": true,
+              "accessLabel": "Total Free"
+            },
+            {
+              "id": "g11-revision",
+              "type": "Revision",
+              "mode": "Online Zoom",
+              "gradeLabel": "10 & 11 ශ්‍රේණි",
+              "dayLabel": "සඳුදා (Monday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false,
+              "accessLabel": "Monthly Class"
+            }
+          ]
+        },
+        "reviews": [
+          {
+            "id": "rev-1",
+            "senderLabel": "Grade 11 Student",
+            "platform": "WhatsApp",
+            "time": "9:42 PM",
+            "message": "සර් අද පාඩම නම් පට්ටම පැහැදිලියි! ගොඩක් ස්තූතියි සර් ❤️"
+          },
+          {
+            "id": "rev-2",
+            "senderLabel": "Grade 11 Student",
+            "platform": "WhatsApp",
+            "time": "8:15 PM",
+            "message": "සර් මේ පාර Term Test එකේ විද්‍යාවට 86ක් තියෙනවා! \uD83D\uDE4F✨"
+          }
+        ]
+      },
+      {
+        "id": "shakila-savinda",
+        "name": "ශකිල සාවින්ද",
+        "subjectShort": "Sinhala · O/L",
+        "subjectSinhala": "සිංහල සහ සාහිත්‍යය",
+        "tagline": "සිංහල · 10/11 ශ්‍රේණි (O/L)",
+        "bio": "10 සහ 11 ශ්‍රේණි සඳහා සිංහල භාෂාව, විචාර සහ සිංහල සාහිත්‍ය රසාස්වාදය Online පන්ති මාලාව.",
+        "medium": "Sinhala Medium",
+        "deliveryMode": "Online Class",
+        "verified": true,
+        "media": {
+          "cardPhotoUrl": "/assets/teachers/shakila-card.webp",
+          "avatarPhotoUrl": "/assets/teachers/shakila-avatar.webp"
+        },
+        "contacts": {
+          "phoneDisplay": "075 145 0166",
+          "phoneHref": "tel:+94751450166",
+          "whatsappDirectUrl": "https://wa.me/94751450166",
+          "whatsappNumbers": [
+            {
+              "display": "075 145 0166",
+              "telHref": "tel:+94751450166",
+              "whatsappHref": "https://wa.me/94751450166"
+            },
+            {
+              "display": "076 259 0616",
+              "telHref": "tel:+94762590616",
+              "whatsappHref": "https://wa.me/94762590616"
+            },
+            {
+              "display": "078 958 7734",
+              "telHref": "tel:+94789587734",
+              "whatsappHref": "https://wa.me/94789587734"
+            }
+          ],
+          "whatsappGroupUrl": "",
+          "whatsappChannelUrl": "https://whatsapp.com/channel/0029Vb8UMYiBA1f29Y9j5u2G",
+          "whatsappChannelLabel": "O/L WhatsApp Channel",
+          "youtubeChannelUrl": ""
+        },
+        "youtubeVideos": [
+          {
+            "id": "yt-shakila-1",
+            "url": "https://www.youtube.com/live/JfPp1lkKK7k?si=ehgaGeOhZJH-5-HE",
+            "title": "සිංහල සජීවී පාඩම 01",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-shakila-2",
+            "url": "https://www.youtube.com/live/XoOYHPRJID4?si=rNu2E-bUa3bKQd1a",
+            "title": "සිංහල සජීවී පාඩම 02",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-shakila-3",
+            "url": "https://www.youtube.com/live/VP65Cnq58xI?si=tYjSqHbrNrAd0yLp",
+            "title": "සිංහල සජීවී පාඩම 03",
+            "subtitle": "YouTube Live · Free Lesson"
+          },
+          {
+            "id": "yt-shakila-4",
+            "url": "https://www.youtube.com/live/FbPGF7ebOsM?si=-nE7pyc4FYfHVREw",
+            "title": "සිංහල සජීවී පාඩම 04",
+            "subtitle": "YouTube Live · Free Lesson"
+          }
+        ],
+        "enrollmentSteps": [],
+        "schedules": {
+          "10": [
+            {
+              "id": "shakila-g10-sinhala",
+              "type": "10 වසර සිංහල",
+              "mode": "Online Class",
+              "dayLabel": "බ්‍රහස්පතින්දා (Thursday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            },
+            {
+              "id": "shakila-g10-vichara",
+              "type": "විචාර පන්තිය",
+              "mode": "Online Class",
+              "dayLabel": "සඳුදා (Monday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            },
+            {
+              "id": "shakila-g10-sahithya",
+              "type": "සිංහල සාහිත්‍ය රසාස්වාදය පන්තිය",
+              "mode": "Online Class",
+              "dayLabel": "බදාදා (Wednesday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            }
+          ],
+          "11": [
+            {
+              "id": "shakila-g11-sinhala",
+              "type": "11 වසර සිංහල",
+              "mode": "Online Class",
+              "dayLabel": "සෙනසුරාදා (Saturday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            },
+            {
+              "id": "shakila-g11-vichara",
+              "type": "විචාර පන්තිය",
+              "mode": "Online Class",
+              "dayLabel": "සඳුදා (Monday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            },
+            {
+              "id": "shakila-g11-sahithya",
+              "type": "සිංහල සාහිත්‍ය රසාස්වාදය පන්තිය",
+              "mode": "Online Class",
+              "dayLabel": "බදාදා (Wednesday)",
+              "timeLabel": "රාත්‍රී 9.00 - 11.00",
+              "isFree": false
+            }
+          ]
+        },
+        "reviews": [
+          {
+            "id": "ss-20261206193543-10",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-10.jpg"
+          },
+          {
+            "id": "ss-20261206193543-9",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-9.jpg"
+          },
+          {
+            "id": "ss-20261206193543-8",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-8.jpg"
+          },
+          {
+            "id": "ss-20261206193543-7",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-7.jpg"
+          },
+          {
+            "id": "ss-20261206193543-6",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-6.jpg"
+          },
+          {
+            "id": "ss-20261206193543-5",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-5.jpg"
+          },
+          {
+            "id": "ss-20261206193543-4",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-4.jpg"
+          },
+          {
+            "id": "ss-20261206193543-3",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-3.jpg"
+          },
+          {
+            "id": "ss-20261206193543-2",
+            "senderLabel": "WhatsApp Student",
+            "platform": "WhatsApp",
+            "time": "",
+            "message": "",
+            "screenshotUrl": "https://cdn.jsdelivr.net/gh/infoolstudyx-dotcom/olstudyx-assets@main/images/teachers/shakila-savinda/reviews/shakila-savinda-20261206193543-2.jpg"
+          }
+        ]
+      }
+    ],
+    "voiceNotes": null,
+    "mcqQuizzes": null
+  }
+}
